@@ -46,7 +46,11 @@
   --radius-3xl: calc(var(--radius) + 12px);
   --radius-4xl: calc(var(--radius) + 16px);
   --color-custom-slate: var(--custom-slate);
+  --color-custom-black: var(--custom-black);
   --shadow-custom: 0px 0px 10px 4px rgba(0, 0, 0, 0.15);
+  --shadow-inside-button: inset 0 0 0 1px #6c788f;
+  --shadow-navbar: 0px 2px 35px 3px rgba(0, 0, 0, 0.04);
+  /* --shadow-navbar: 0px 6px 12px 1px rgba(0, 0, 0, 0.02); */
 }
 
 :root {
@@ -84,6 +88,7 @@
   --sidebar-border: oklch(0.922 0 0);
   --sidebar-ring: oklch(0.708 0 0);
   --custom-slate: oklch(0.6732 0.0282 259.04);
+  --custom-black: oklch(0.243 0.0123 264.31);
 }
 
 .dark {
@@ -120,6 +125,7 @@
   --sidebar-border: oklch(1 0 0 / 10%);
   --sidebar-ring: oklch(0.556 0 0);
   --custom-slate: oklch(0.6732 0.0282 259.04);
+  --custom-black: oklch(0.243 0.0123 264.31);
 }
 
 @layer base {
@@ -129,4 +135,13 @@
   body {
     @apply bg-background text-foreground;
   }
+}
+
+.custom-hero-gradient {
+  background: linear-gradient(
+      0deg,
+      rgba(255, 255, 255, 0.9),
+      rgba(255, 255, 255, 0.9)
+    ),
+    #007aff;
 }
