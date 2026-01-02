@@ -1,4 +1,3 @@
-import Image from "next/image";
 import HeroContainer from "./_components/HeroContainer";
 
 export default function Home() {
